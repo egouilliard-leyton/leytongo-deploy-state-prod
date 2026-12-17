@@ -1,9 +1,10 @@
 {
-  "sha": "dbb69bac2929dec0a805f13f64b457f9572432d0",
+  "sha": "99c2851cafd57b2ea7b07faf48c0510276b84c3f",
   "digests": {
-    "back": "sha256:6b1947aed1b1053651a7c5bc298df3c695db9f9fbc11902b9cc3e183d9526598",
-    "front": "sha256:3effba9ec9286a7c0915e0a825c98305b7079fa8bdc2e1df187524057a530724"
+    "back": "sha256:11f6757c1641ebfc88b0879337b55ec7905911214c8d1d763750f66fe0a0018c",
+    "front": "sha256:c63a32b5e30dff56b05bb55d3c5880ee2fc41adc92eccf8aab26212d1764a531",
+    "java": "sha256:c0a6a382075082e668ab8f180940903b4e002cafb2669c92b019f0dc142fa94b"
   },
-  "deployed_at": "2026-12-07T10:56:39Z",
+  "deployed_at": "2026-12-17T21:14:53Z",
   "by": "manual"
 }
